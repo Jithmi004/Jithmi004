@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" role="img" aria-labelledby="t d">
   <title id="t">GET /v1/engineers/jithmi</title>
-  <desc id="d">An API response describing Jithmi Ranasinghe: Senior Software Engineer at Choreo Labs, building AI Agent Manager, API Manager and API Platform.</desc>
+  <desc id="d">An API response describing Jithmi Ranasinghe: Senior Software Engineer at Choreo Labs, building AI Agent Manager and API Manager.</desc>
 
   <style>
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 14px; }
