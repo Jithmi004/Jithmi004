@@ -1,15 +1,6 @@
-# Jithmi Ranasinghe
-
-Senior Software Engineer at **Choreo Labs**, building API management and AI agent platforms.
-Computer Science & Engineering, University of Moratuwa.
+<img src="./hello.svg" width="720" alt="GET /v1/engineers/jithmi returns 200 OK: Jithmi Ranasinghe, Senior Software Engineer at Choreo Labs, building AI Agent Manager, API Manager and API Platform.">
 
 [LinkedIn](https://www.linkedin.com/in/jithmi-ranasinghe004/) · [Agent Manager](https://github.com/wso2/agent-manager) · [API Manager](https://github.com/wso2/product-apim)
-
-### What I work on
-
-- **AI Agent Manager** – an open control plane to deploy, manage and govern AI agents at scale
-- **API Manager & API Platform** – API lifecycle management across cloud, hybrid and on-prem
-- Docs for the platforms above, because good docs ship features too
 
 ### Tech I use
 
