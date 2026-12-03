@@ -1,4 +1,4 @@
-<img src="./hello.svg" width="720" alt="GET /v1/engineers/jithmi returns 200 OK: Jithmi Ranasinghe, Senior Software Engineer at Choreo Labs, building AI Agent Manager, API Manager and API Platform.">
+<img src="./hello.svg" width="720" alt="GET /v1/engineers/jithmi returns 200 OK: Jithmi Ranasinghe, Senior Software Engineer at Choreo Labs, building AI Agent Manager and API Manager.">
 
 [LinkedIn](https://www.linkedin.com/in/jithmi-ranasinghe004/) · [Agent Manager](https://github.com/wso2/agent-manager) · [API Manager](https://github.com/wso2/product-apim)
 
