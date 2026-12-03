@@ -15,7 +15,6 @@
 
 - 🤖 **AI Agent Manager** – an open control plane to deploy, manage and govern AI agents at scale
 - 🔌 **API Manager & API Platform** – API lifecycle management across cloud, hybrid and on-prem
-- 🔐 **Identity & OAuth** – inbound auth / key-manager integrations with WSO2 Identity Server
 - 📚 Docs for the platforms above, because good docs ship features too
 
 ### 🧰 Tech I use
